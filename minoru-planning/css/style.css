@@ -820,6 +820,15 @@ section[id], .contact-section[id] {
   display: inline-block;
 }
 
+.sp-hide {
+  display: inline;
+}
+@media (max-width: 768px) {
+  .sp-hide {
+    display: none;
+  }
+}
+
 /* --- Responsive --- */
 @media (max-width: 768px) {
   .sp-only {
