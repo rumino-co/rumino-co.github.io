@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0f9ff"/>
+      <stop offset="1" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3f1fd"/>
+      <stop offset="1" stop-color="#cfe6fa"/>
+    </linearGradient>
+    <g id="house">
+      <polygon points="-14,0 70,-52 154,0" fill="#1e3a8a"/>
+      <rect x="0" y="0" width="140" height="96" fill="#ffffff"/>
+      <rect x="58" y="40" width="30" height="56" fill="#1e40af" rx="2"/>
+      <rect x="16" y="24" width="28" height="28" fill="#e0f2fe" stroke="#3b82f6" stroke-width="3"/>
+      <rect x="100" y="24" width="28" height="28" fill="#e0f2fe" stroke="#3b82f6" stroke-width="3"/>
+      <rect x="20" y="28" width="20" height="9" fill="#fde68a"/>
+      <rect x="104" y="28" width="20" height="9" fill="#fde68a"/>
+    </g>
+    <g id="tree">
+      <rect x="-6" y="0" width="12" height="28" fill="#7c5f4c" rx="3"/>
+      <circle cx="0" cy="-26" r="34" fill="#4ade80"/>
+      <circle cx="-22" cy="-8" r="22" fill="#86efac"/>
+      <circle cx="22" cy="-8" r="22" fill="#22c55e"/>
+    </g>
+    <g id="cloud" fill="#ffffff" opacity="0.95">
+      <ellipse cx="0" cy="0" rx="58" ry="24"/>
+      <ellipse cx="-38" cy="8" rx="36" ry="18"/>
+      <ellipse cx="40" cy="8" rx="40" ry="18"/>
+    </g>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1600" height="700" fill="url(#sky)"/>
+
+  <!-- Warm sun in cool sky -->
+  <circle cx="1300" cy="150" r="130" fill="#bae6fd" opacity="0.4"/>
+  <circle cx="1300" cy="150" r="95" fill="#fef9c3" opacity="0.55"/>
+  <circle cx="1300" cy="150" r="62" fill="#fcd34d"/>
+  <g stroke="#bae6fd" stroke-width="10" stroke-linecap="round" opacity="0.9">
+    <line x1="1300" y1="30" x2="1300" y2="58"/>
+    <line x1="1300" y1="242" x2="1300" y2="270"/>
+    <line x1="1180" y1="150" x2="1208" y2="150"/>
+    <line x1="1392" y1="150" x2="1420" y2="150"/>
+    <line x1="1215" y1="65" x2="1235" y2="85"/>
+    <line x1="1365" y1="215" x2="1385" y2="235"/>
+    <line x1="1385" y1="65" x2="1365" y2="85"/>
+    <line x1="1235" y1="215" x2="1215" y2="235"/>
+  </g>
+
+  <!-- Clouds -->
+  <use href="#cloud" transform="translate(260 130)"/>
+  <use href="#cloud" transform="translate(700 90) scale(0.8)"/>
+  <use href="#cloud" transform="translate(1060 220) scale(0.6)"/>
+
+  <!-- Distant hills -->
+  <path d="M0 470 Q 260 360 520 452 Q 760 530 1040 430 Q 1320 340 1600 450 L1600 700 L0 700 Z" fill="#dbeafe"/>
+
+  <!-- Ground -->
+  <path d="M0 520 Q 400 496 800 512 Q 1200 528 1600 508 L1600 700 L0 700 Z" fill="url(#ground)"/>
+
+  <!-- Road -->
+  <path d="M700 700 L760 520 L840 520 L960 700 Z" fill="#e2e8f0"/>
+  <path d="M810 700 L800 520" stroke="#ffffff" stroke-width="8" stroke-dasharray="26 30" fill="none"/>
+
+  <!-- Houses (left) -->
+  <use href="#house" transform="translate(90 428)"/>
+  <use href="#house" transform="translate(300 448) scale(0.85)"/>
+  <use href="#house" transform="translate(490 436) scale(0.95)"/>
+
+  <!-- Houses (right) -->
+  <use href="#house" transform="translate(1000 440) scale(0.9)"/>
+  <use href="#house" transform="translate(1200 428)"/>
+  <use href="#house" transform="translate(1420 450) scale(0.8)"/>
+
+  <!-- Trees -->
+  <use href="#tree" transform="translate(60 540)"/>
+  <use href="#tree" transform="translate(268 550) scale(0.8)"/>
+  <use href="#tree" transform="translate(672 552) scale(0.9)"/>
+  <use href="#tree" transform="translate(962 548) scale(0.75)"/>
+  <use href="#tree" transform="translate(1388 552) scale(0.85)"/>
+  <use href="#tree" transform="translate(1560 545)"/>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0f9ff"/>
+      <stop offset="1" stop-color="#dbeafe"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="750" fill="url(#bg)"/>
+
+  <!-- Warm sun -->
+  <circle cx="840" cy="120" r="70" fill="#bae6fd" opacity="0.5"/>
+  <circle cx="840" cy="120" r="44" fill="#fcd34d"/>
+
+  <!-- Cloud -->
+  <g fill="#ffffff" opacity="0.95">
+    <ellipse cx="220" cy="110" rx="58" ry="24"/>
+    <ellipse cx="182" cy="118" rx="36" ry="18"/>
+    <ellipse cx="260" cy="118" rx="40" ry="18"/>
+  </g>
+
+  <!-- Ground -->
+  <path d="M0 600 Q 250 580 500 592 Q 750 604 1000 588 L1000 750 L0 750 Z" fill="#cfe6fa"/>
+
+  <!-- Apartment building -->
+  <g>
+    <rect x="120" y="220" width="360" height="380" fill="#ffffff" stroke="#1e3a8a" stroke-width="6" rx="6"/>
+    <rect x="120" y="196" width="360" height="36" fill="#1e3a8a" rx="6"/>
+    <!-- Windows grid -->
+    <g fill="#e0f2fe" stroke="#3b82f6" stroke-width="4">
+      <rect x="156" y="264" width="64" height="56" rx="4"/>
+      <rect x="268" y="264" width="64" height="56" rx="4"/>
+      <rect x="380" y="264" width="64" height="56" rx="4"/>
+      <rect x="156" y="368" width="64" height="56" rx="4"/>
+      <rect x="268" y="368" width="64" height="56" rx="4"/>
+      <rect x="380" y="368" width="64" height="56" rx="4"/>
+      <rect x="156" y="472" width="64" height="56" rx="4"/>
+      <rect x="380" y="472" width="64" height="56" rx="4"/>
+    </g>
+    <!-- Lit windows (warm light) -->
+    <rect x="272" y="372" width="56" height="48" fill="#fde68a"/>
+    <rect x="160" y="268" width="56" height="48" fill="#fde68a"/>
+    <!-- Entrance -->
+    <rect x="268" y="472" width="64" height="128" fill="#1e40af" rx="4"/>
+    <rect x="292" y="530" width="10" height="18" fill="#fde68a" rx="2"/>
+  </g>
+
+  <!-- House beside -->
+  <g transform="translate(560 420)">
+    <polygon points="-20,0 110,-84 240,0" fill="#1e3a8a"/>
+    <rect x="0" y="0" width="220" height="180" fill="#ffffff" stroke="#1e3a8a" stroke-width="6"/>
+    <rect x="88" y="76" width="48" height="104" fill="#1e40af" rx="3"/>
+    <rect x="24" y="40" width="44" height="44" fill="#e0f2fe" stroke="#3b82f6" stroke-width="4"/>
+    <rect x="152" y="40" width="44" height="44" fill="#fde68a" stroke="#3b82f6" stroke-width="4"/>
+  </g>
+
+  <!-- Big key -->
+  <g transform="translate(820 480) rotate(-30)" fill="none" stroke="#172554" stroke-width="18" stroke-linecap="round">
+    <circle cx="0" cy="0" r="46"/>
+    <line x1="34" y1="32" x2="120" y2="112"/>
+    <line x1="94" y1="88" x2="122" y2="62"/>
+    <line x1="118" y1="110" x2="146" y2="84"/>
+  </g>
+
+  <!-- Trees -->
+  <g transform="translate(60 590)">
+    <rect x="-6" y="0" width="12" height="26" fill="#7c5f4c" rx="3"/>
+    <circle cx="0" cy="-24" r="30" fill="#4ade80"/>
+    <circle cx="-18" cy="-8" r="18" fill="#86efac"/>
+  </g>
+  <g transform="translate(950 610) scale(0.8)">
+    <rect x="-6" y="0" width="12" height="26" fill="#7c5f4c" rx="3"/>
+    <circle cx="0" cy="-24" r="30" fill="#4ade80"/>
+    <circle cx="18" cy="-8" r="18" fill="#22c55e"/>
+  </g>
+</svg>
